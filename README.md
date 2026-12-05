@@ -230,6 +230,63 @@ g++ -std=c++20 -O2 main.cpp -o 1A2B.exe
 ```
 
 **注意**：`Config/rules.txt` 是以**相对当前工作目录**的路径打开的，不是相对可执行文件。从别的目录启动时游戏本身正常，但 `/help` 会提示"无法打开文件"。解决办法是从项目根目录启动，或把 `Config/` 复制到当前目录。
+=======
+首次运行时，程序会自动将 `Config` 目录复制到可执行文件所在目录。
+
+## 已知问题
+
+1. **Windows 中文编码**：在某些终端环境下，中文可能显示为乱码。建议使用 Windows Terminal 或支持 UTF-8 的终端。
+
+2. **输入缓冲**：在 Unix 系统上使用 `Ctrl+C` 强制退出后，可能需要手动清除输入缓冲区。
+
+3. **全屏模式**：在 Windows 上，按 ESC 返回主界面时，终端可能不会完全恢复到正常状态（取决于终端模拟器）。
+
+4. **并发访问**：Config/rules.txt 文件在多线程环境下可能存在竞态条件（当前版本为单线程程序，不受影响）。
+
+## 贡献指南
+
+欢迎提交 Issue 和 Pull Request！
+
+### 开发流程
+
+1. Fork 本项目
+2. 创建特性分支（`git checkout -b feature/AmazingFeature`）
+3. 提交更改（`git commit -m 'Add some AmazingFeature'`）
+4. 推送到分支（`git push origin feature/AmazingFeature`）
+5. 开启 Pull Request
+
+### 代码规范
+
+- 使用 C++20 标准
+- 遵循 Google C++ Style Guide
+- 添加必要的注释
+- 更新相关文档
+
+### 建议的改进方向
+
+- [ ] 添加网络对战模式
+- [ ] 支持自定义难度（数字重复、位数等）
+- [ ] 添加游戏历史记录功能
+- [ ] 支持更多终端主题
+- [ ] 添加单元测试
+- [ ] 优化移动端终端兼容性
+
+## 许可证
+
+本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件。
+
+## 致谢
+
+- 1A2B 游戏规则参考自经典的数字猜谜游戏
+- CMake 构建系统参考自 CMake 官方文档
+- 终端颜色代码参考自 ANSI escape codes 规范
+
+## 联系方式
+
+如有问题或建议，请通过以下方式联系：
+
+- 提交 [Issue](https://github.com/qym81/1A2B/issues)
+- 发送邮件至 qym20130801@outlook.com
 
 ---
 
