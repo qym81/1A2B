@@ -163,8 +163,8 @@ g++ -std=c++20 -O2 main.cpp -o 1A2B.exe
 
 如有问题或建议，请通过以下方式联系：
 
-- 提交 [Issue](https://github.com/yourusername/1A2B/issues)
-- 发送邮件至 your.email@example.com
+- 提交 [Issue](https://github.com/qym81/1A2B/issues)
+- 发送邮件至 qym20130801@outlook.com
 
 ---
 
