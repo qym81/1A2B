@@ -1,6 +1,6 @@
 # 1A2B(Bulls and Cows) CLI
 
-[English](README_en.md) [中文](README.md)
+[English](README_en.md)    [中文](README.md)
 
 一个用 C++20 编写的命令行版 1A2B 猜数字游戏（类似 Mastermind）。
 
